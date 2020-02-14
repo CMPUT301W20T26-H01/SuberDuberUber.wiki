@@ -2,6 +2,9 @@ Welcome to the SuberDuberUber wiki!
 
 # Terminology
 **User** - Defines a user of the app. A user can be either a Rider or a Driver. A user has a username, email and phone number.
+**Path** - Defines the path a ride will take so that a distance and fare can be calculated from it.
+**QR-Bucks** - The currency used for paying for rides.
+**Wallet** - A place to store QR-Bucks.
 
 # Related/Competetive Products
 * [Uber](https://www.uber.com/ca/en/)
