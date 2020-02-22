@@ -16,8 +16,8 @@ Welcome to the SuberDuberUber wiki!
 * [Taxis](https://edmtaxi.com/)
 
 # Diagrams
-## UI
-![Figma Design](https://www.figma.com/file/Jf1s2nhjnNQH3fyHot94nl/SuberDuberUber?node-id=0%3A1)
+## User Interface
+[Figma Link](https://www.figma.com/file/Jf1s2nhjnNQH3fyHot94nl/SuberDuberUber?node-id=0%3A1)
 ## UML
 ![UML Diagram](https://github.com/CMPUT301W20T26-H01/SuberDuberUber/raw/master/doc/UML-1.png)
 
