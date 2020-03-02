@@ -11,7 +11,7 @@ Welcome to the SuberDuberUber wiki!
 
 **QR-Bucks** - The currency used for paying for rides.
 
-**Wallet** - A place to store QR-Bucks.
+**Wallet** - A place to store QR-Bucks. Each user (driver or rider) has a unique wallet ID that is generated on account creation and represented by a QR code. The wallet ID will reference the balance for that wallet and transaction history. A user can pay another user by entering the amount to send and scanning the other user's QR code.
 
 # Related/Competetive Products
 * [Uber](https://www.uber.com/ca/en/)
